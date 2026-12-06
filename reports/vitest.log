@@ -1,0 +1,423 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 /home/dev1/grantex
+
+ ❯ tests/e2e/prepaid-wallets.test.ts (0 test)
+ ❯ tests/e2e/portal-features.test.ts (47 tests | 1 failed) 5478ms
+   ✓ Dashboard Overview (3)
+     ✓ lists agents (empty initially) 118ms
+     ✓ lists grants (empty initially) 83ms
+     ✓ lists audit entries 76ms
+   ✓ Agent CRUD (5)
+     ✓ creates an agent 127ms
+     ✓ gets agent detail 80ms
+     ✓ updates agent 89ms
+     ✓ lists agents (shows created agent) 74ms
+     ✓ deletes agent 169ms
+   ✓ Auth Flow, Grants, Tokens (5)
+     ✓ authorizes and gets code (sandbox) 222ms
+     ✓ gets grant detail 97ms
+     ✓ verifies token 96ms
+     ✓ revokes grant 110ms
+     ✓ verifies token is invalid after revocation 78ms
+   ✓ Policies CRUD (3)
+     ✓ creates a policy 88ms
+     ✓ lists policies 77ms
+     ✓ deletes policy 71ms
+   ✓ Webhooks CRUD (3)
+     ✓ creates a webhook 110ms
+     ✓ lists webhooks 88ms
+     ✓ deletes webhook 81ms
+   ✓ Anomalies (2)
+     ✓ detects anomalies 111ms
+     ✓ lists anomalies 80ms
+   ✓ Compliance (1)
+     ✓ gets compliance summary 89ms
+   ✓ Usage (2)
+     ✓ gets current usage 70ms
+     ✓ gets usage history 76ms
+   ✓ Budgets (5)
+     ✓ allocates budget 91ms
+     ✓ gets budget balance 70ms
+     ✓ debits budget 91ms
+     ✓ lists budget allocations 78ms
+     ✓ lists transactions 84ms
+   ✓ DPDP Compliance (6)
+     ✓ creates consent notice 94ms
+     ✓ creates consent record 110ms
+     ✓ lists consent records 80ms
+     ✓ gets principal records 80ms
+     ✓ files grievance 94ms
+     ✓ creates DPDP export 102ms
+   ✓ Settings (2)
+     ✓ gets developer profile 72ms
+     ✓ gets billing subscription 70ms
+   ✓ Domains (1)
+     ✓ lists domains 78ms
+   ✓ WebAuthn (1)
+     ✓ lists credentials 78ms
+   ✓ Credentials (1)
+     ✓ lists credentials 111ms
+   ✓ Trust Registry (1)
+     ✓ serves the public registry search 70ms
+   ❯ Well-Known Endpoints (3)
+     ✓ serves DID document 75ms
+     ✓ serves JWKS 81ms
+     × serves Prometheus metrics 7ms
+   ✓ Passports (2)
+     ✓ issues passport 115ms
+     ✓ lists passports 75ms
+   ✓ Principal Sessions (1)
+     ✓ creates principal session 77ms
+ ❯ tests/e2e/wallet-spend-controls.test.ts (0 test)
+ ❯ tests/e2e/emergency-stop.test.ts (0 test)
+ ❯ tests/e2e/dpdp.test.ts (0 test)
+ ❯ tests/e2e/cross-feature.test.ts (0 test)
+ ❯ tests/e2e/e2e.test.ts (0 test)
+ ❯ tests/e2e/budget.test.ts (0 test)
+ ❯ tests/e2e/compliance.test.ts (0 test)
+ ❯ tests/e2e/oauth-agent-profile.test.ts (0 test)
+ ❯ tests/e2e/sso.test.ts (0 test)
+ ❯ tests/e2e/policies.test.ts (0 test)
+ ❯ tests/e2e/vault.test.ts (0 test)
+ ❯ tests/e2e/live-mode.test.ts (0 test)
+ ❯ tests/e2e/scim.test.ts (0 test)
+ ❯ tests/e2e/revocation-propagation.test.ts (0 test)
+ ❯ tests/e2e/webhooks.test.ts (0 test)
+ ❯ tests/e2e/usage.test.ts (0 test)
+ ❯ tests/e2e/domains.test.ts (0 test)
+ ❯ tests/e2e/credentials.test.ts (0 test)
+ ❯ tests/e2e/principal-sessions.test.ts (0 test)
+ ❯ tests/e2e/daap-hardening.test.ts (0 test)
+ ❯ tests/e2e/mpp-passport.test.ts (0 test)
+ ❯ tests/e2e/enforce-integration.test.ts (0 test)
+ ❯ tests/e2e/agent-redirect-uris.test.ts (0 test)
+ ❯ tests/e2e/events.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 25 ⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/e2e/agent-redirect-uris.test.ts [ tests/e2e/agent-redirect-uris.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/agent-redirect-uris.test.ts:3:1
+      1| import { randomBytes } from 'node:crypto';
+      2| import { beforeAll, describe, expect, it } from 'vitest';
+      3| import { Grantex } from '@grantex/sdk';
+       | ^
+      4|
+      5| const BASE_URL = process.env.E2E_BASE_URL ?? 'http://localhost:3001';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/26]⎯
+
+ FAIL  tests/e2e/budget.test.ts [ tests/e2e/budget.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/budget.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/26]⎯
+
+ FAIL  tests/e2e/compliance.test.ts [ tests/e2e/compliance.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/compliance.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/26]⎯
+
+ FAIL  tests/e2e/credentials.test.ts [ tests/e2e/credentials.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/credentials.test.ts:9:1
+      7|
+      8| import { describe, it, expect, beforeAll } from 'vitest';
+      9| import { Grantex } from '@grantex/sdk';
+       | ^
+     10|
+     11| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/26]⎯
+
+ FAIL  tests/e2e/cross-feature.test.ts [ tests/e2e/cross-feature.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/cross-feature.test.ts:14:1
+     12|
+     13| import { describe, it, expect, beforeAll } from 'vitest';
+     14| import { Grantex, verifyGrantToken } from '@grantex/sdk';
+       | ^
+     15|
+     16| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/26]⎯
+
+ FAIL  tests/e2e/daap-hardening.test.ts [ tests/e2e/daap-hardening.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/daap-hardening.test.ts:3:1
+      1| import { createHash, generateKeyPairSync, randomBytes } from 'node:cry…
+      2| import { describe, expect, it } from 'vitest';
+      3| import { Grantex } from '@grantex/sdk';
+       | ^
+      4|
+      5| const BASE_URL = process.env.E2E_BASE_URL ?? 'http://localhost:3001';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/26]⎯
+
+ FAIL  tests/e2e/domains.test.ts [ tests/e2e/domains.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/domains.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/26]⎯
+
+ FAIL  tests/e2e/dpdp.test.ts [ tests/e2e/dpdp.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/dpdp.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/26]⎯
+
+ FAIL  tests/e2e/e2e.test.ts [ tests/e2e/e2e.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/e2e.test.ts:12:1
+     10|
+     11| import { describe, it, expect, beforeAll } from 'vitest';
+     12| import { Grantex, verifyGrantToken } from '@grantex/sdk';
+       | ^
+     13|
+     14| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/26]⎯
+
+ FAIL  tests/e2e/emergency-stop.test.ts [ tests/e2e/emergency-stop.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/emergency-stop.test.ts:32:1
+     30| import { createEmergencyStopRaceBarrier } from '../helpers/emergency-s…
+     31| import { emergencyStopReport, releaseLoopbackUrl } from '../../scripts…
+     32| import { Grantex, ToolManifest, Permission, DenialReason, RevocationSu…
+       | ^
+     33|
+     34| const BASE_URL = releaseLoopbackUrl(process.env['REVOCATION_RELEASE_BA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/26]⎯
+
+ FAIL  tests/e2e/enforce-integration.test.ts [ tests/e2e/enforce-integration.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/enforce-integration.test.ts:6:1
+      4|  */
+      5| import { describe, it, expect, beforeAll } from 'vitest';
+      6| import { Grantex, ToolManifest, Permission } from '@grantex/sdk';
+       | ^
+      7|
+      8| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/26]⎯
+
+ FAIL  tests/e2e/events.test.ts [ tests/e2e/events.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/events.test.ts:3:1
+      1| /** Event-stream regression: run with EVENT_STREAM_READY_ENABLED=true …
+      2| import { describe, it, expect, beforeAll } from 'vitest';
+      3| import { Grantex } from '@grantex/sdk';
+       | ^
+      4|
+      5| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/26]⎯
+
+ FAIL  tests/e2e/live-mode.test.ts [ tests/e2e/live-mode.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/live-mode.test.ts:14:1
+     12|
+     13| import { describe, it, expect, beforeAll } from 'vitest';
+     14| import { Grantex } from '@grantex/sdk';
+       | ^
+     15|
+     16| const BASE_URL = process.env['E2E_BASE_URL'] ?? 'https://grantex-auth-…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/26]⎯
+
+ FAIL  tests/e2e/mpp-passport.test.ts [ tests/e2e/mpp-passport.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/mpp-passport.test.ts:15:1
+     13|
+     14| import { describe, it, expect, beforeAll } from 'vitest';
+     15| import { Grantex } from '@grantex/sdk';
+       | ^
+     16|
+     17| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/26]⎯
+
+ FAIL  tests/e2e/oauth-agent-profile.test.ts [ tests/e2e/oauth-agent-profile.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/oauth-agent-profile.test.ts:2:1
+      1| import { afterAll, describe, expect, it } from 'vitest';
+      2| import { generateOAuthAgentKey, OAuthAgentClient } from '@grantex/sdk';
+       | ^
+      3|
+      4| const API_BASE_URL = (process.env.E2E_BASE_URL ?? 'http://localhost:30…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/26]⎯
+
+ FAIL  tests/e2e/policies.test.ts [ tests/e2e/policies.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/policies.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/26]⎯
+
+ FAIL  tests/e2e/prepaid-wallets.test.ts [ tests/e2e/prepaid-wallets.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/prepaid-wallets.test.ts:3:1
+      1| import { randomUUID } from 'node:crypto';
+      2| import { afterAll, describe, expect, it } from 'vitest';
+      3| import {
+       | ^
+      4|   generateOAuthAgentKey,
+      5|   OAuthAgentClient,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/26]⎯
+
+ FAIL  tests/e2e/principal-sessions.test.ts [ tests/e2e/principal-sessions.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/principal-sessions.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/26]⎯
+
+ FAIL  tests/e2e/revocation-propagation.test.ts [ tests/e2e/revocation-propagation.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/revocation-propagation.test.ts:18:1
+     16| import { describe, it, expect, beforeAll, afterAll } from 'vitest';
+     17| import { writeFileSync } from 'node:fs';
+     18| import { Grantex, ToolManifest, Permission, DenialReason, RevocationSu…
+       | ^
+     19|
+     20| const BASE_URL = process.env['REVOCATION_RELEASE_BASE_URL'];
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/26]⎯
+
+ FAIL  tests/e2e/scim.test.ts [ tests/e2e/scim.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/scim.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/26]⎯
+
+ FAIL  tests/e2e/sso.test.ts [ tests/e2e/sso.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/sso.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/26]⎯
+
+ FAIL  tests/e2e/usage.test.ts [ tests/e2e/usage.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/usage.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/26]⎯
+
+ FAIL  tests/e2e/vault.test.ts [ tests/e2e/vault.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/vault.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/26]⎯
+
+ FAIL  tests/e2e/wallet-spend-controls.test.ts [ tests/e2e/wallet-spend-controls.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/wallet-spend-controls.test.ts:3:1
+      1| import { randomUUID } from 'node:crypto';
+      2| import { afterAll, describe, expect, it } from 'vitest';
+      3| import {
+       | ^
+      4|   generateOAuthAgentKey,
+      5|   OAuthAgentClient,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/26]⎯
+
+ FAIL  tests/e2e/webhooks.test.ts [ tests/e2e/webhooks.test.ts ]
+Error: Failed to resolve entry for package "@grantex/sdk". The package may have incorrect main/module/exports specified in its package.json.
+ ❯ tests/e2e/webhooks.test.ts:10:1
+      8|
+      9| import { describe, it, expect, beforeAll } from 'vitest';
+     10| import { Grantex } from '@grantex/sdk';
+       | ^
+     11|
+     12| const BASE_URL = process.env.E2E_BASE_URL ?? 'https://grantex-auth-dd4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/26]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/e2e/portal-features.test.ts > Well-Known Endpoints > serves Prometheus metrics
+Error: METRICS_API_KEY env var is required for the /metrics e2e check against a non-local BASE_URL. The production auth-service requires Bearer-token auth on /metrics; see apps/auth-service/src/routes/metrics.ts. Add the secret to the workflow step that runs portal-features.test.ts.
+ ❯ tests/e2e/portal-features.test.ts:469:13
+    467|     const isLocal = /^https?:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/.tes…
+    468|     if (!metricsKey && !isLocal) {
+    469|       throw new Error(
+       |             ^
+    470|         'METRICS_API_KEY env var is required for the /metrics e2e chec…
+    471|           + 'BASE_URL. The production auth-service requires Bearer-tok…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/26]⎯
+
+
+ Test Files  26 failed (26)
+      Tests  1 failed | 46 passed (47)
+   Start at  19:37:40
+   Duration  9.99s (tests 97%, worker 2%, transform 1%)
+
+    Isolate  26 workers spawned · ~126ms startup each (spawn + environment, per file)
+             at least ~3.15s faster with isolate: false — reuses workers across files instead of one per file
+

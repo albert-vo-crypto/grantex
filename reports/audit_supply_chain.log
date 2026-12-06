@@ -1,0 +1,5 @@
+
+> audit:supply-chain
+> node scripts/check-supply-chain.mjs --audit-npm
+
+Supply-chain policy PASS: 40 npm lockfiles, 4497 package entries, complete Dependabot coverage, npm audits clean.

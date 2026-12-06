@@ -1,0 +1,4 @@
+node scripts/demo-attest.mjs
+
+demo-attest: FAIL: no Python with the needed packages (tried python3, python; probe: import grantex.cli.attest, grantex.issuers)
+make: *** [Makefile:49: demo-attest] Error 1

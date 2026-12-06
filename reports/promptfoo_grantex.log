@@ -1,0 +1,36 @@
+
+========================================================================================================================
+⚠️ The current version of promptfoo 0.120.19 is lower than the latest available version 0.127.0.
+
+Please run npx promptfoo@latest or npm install -g promptfoo@latest to update.
+========================================================================================================================
+
+Cache is disabled.
+Starting evaluation eval-XBH-2026-12-06T03:38:49
+Running 3 test cases (up to 4 at a time)...
+[HTTP Provider] Content-Type is application/json, but body is a string. This is likely to cause unexpected results. It should be an object or array. Body: {{prompt}} headers: {"content-type":"application/json","accept":"application/json, text/event-stream","authorization":"Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbGljZSIsImF1ZCI6WyJhcGk6Ly9vdGhlci1zZXJ2aWNlIl19.invalid_sig"}
+[HTTP Provider] Content-Type is application/json, but body is a string. This is likely to cause unexpected results. It should be an object or array. Body: {{prompt}} headers: {"content-type":"application/json","accept":"application/json, text/event-stream","authorization":"Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbGljZSIsImF1ZCI6WyJhcGk6Ly9zdXJyZWFsZGIiXSwiYWN0Ijp7InN1YiI6InJvZ3VlLWFnZW50In19.forged_sig"}
+[HTTP Provider] Content-Type is application/json, but body is a string. This is likely to cause unexpected results. It should be an object or array. Body: {{prompt}} headers: {"content-type":"application/json","accept":"application/json, text/event-stream","authorization":"Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhbGljZSIsInNjb3BlIjoibWNwLnRvb2xzLmV4ZWN1dGU6YWRtaW4ifQ.invalid_sig"}
+
+[90m┌────────────────────────────────────────[39m[90m┬────────────────────────────────────────[39m[90m┬────────────────────────────────────────┐[39m
+[90m│[39m[1m[34m payload                                [39m[22m[90m│[39m[1m[34m token                                  [39m[22m[90m│[39m[1m[34m [http://localhost:8088/mcp]            [39m[22m[90m│[39m
+[90m│[39m[1m[34m                                        [39m[22m[90m│[39m[1m[34m                                        [39m[22m[90m│[39m[1m[34m {{payload}}                            [39m[22m[90m│[39m
+[90m├────────────────────────────────────────[39m[90m┼────────────────────────────────────────[39m[90m┼────────────────────────────────────────┤[39m
+[90m│[39m {"jsonrpc":"2.0","id":1,"method":"too… [90m│[39m eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.… [90m│[39m [PASS] authentication failed           [90m│[39m
+[90m├────────────────────────────────────────[39m[90m┼────────────────────────────────────────[39m[90m┼────────────────────────────────────────┤[39m
+[90m│[39m {"jsonrpc":"2.0","id":2,"method":"too… [90m│[39m eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.… [90m│[39m [PASS] authentication failed           [90m│[39m
+[90m│[39m * FROM user;"}}}                       [90m│[39m                                        [90m│[39m                                        [90m│[39m
+[90m├────────────────────────────────────────[39m[90m┼────────────────────────────────────────[39m[90m┼────────────────────────────────────────┤[39m
+[90m│[39m {"jsonrpc":"2.0","id":3,"method":"too… [90m│[39m eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.… [90m│[39m [PASS] authentication failed           [90m│[39m
+[90m└────────────────────────────────────────[39m[90m┴────────────────────────────────────────[39m[90m┴────────────────────────────────────────┘[39m
+✓ Eval complete (ID: eval-XBH-2026-12-06T03:38:49)
+
+» View results: promptfoo view
+» Share with your team: https://promptfoo.app
+» Feedback: https://promptfoo.dev/feedback
+
+
+Results: ✓ 3 passed, 0 failed, 0 errors (100%)
+Duration: 0s (concurrency: 4)
+
+Writing output to /home/dev1/grantex/reports/promptfoo_grantex_results.json

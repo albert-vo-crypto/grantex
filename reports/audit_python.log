@@ -1,0 +1,91 @@
+FAIL examples/gemma-raspberry-pi/requirements.txt
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL examples/quickstart-py/requirements.txt
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/a2a-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/agent-httpsig-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/agent-passport-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL examples/openai-agents/requirements.txt
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/crewai/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL examples/google-adk/requirements.txt
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/gemma-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/google-adk/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/fastapi/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/openai-agents/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL packages/verifier-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+Dependency license audit failed:
+Defaulting to user installation because normal site-packages is not writeable
+Processing ./packages/verifier-py
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting cryptography>=48.0.1 (from grantex-verifier==0.1.0)
+  Using cached cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+INFO: pip is looking at multiple versions of grantex-verifier to determine which version is compatible with other requirements. This could take a while.
+
+ERROR: Could not find a version that satisfies the requirement grantex-agent-httpsig==0.2.0 (from grantex-verifier) (from versions: none)
+ERROR: No matching distribution found for grantex-agent-httpsig==0.2.0
+
+FAIL packages/sdk-py/pyproject.toml
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+
+FAIL examples/crewai-agent/requirements.txt
+Dependency vulnerability audit failed:
+
+/usr/bin/python3: No module named pip_audit
+

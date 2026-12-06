@@ -1,0 +1,4 @@
+node scripts/demo-verify.mjs
+
+demo-verify: FAIL: no Python with the needed packages (tried python3, python; probe: import grantex.cli.attest, grantex_verifier, grantex_agent_httpsig)
+make: *** [Makefile:56: demo-verify] Error 1
